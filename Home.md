@@ -1,3 +1,24 @@
-# Welcome to the ROF_PlayerVault wiki!
-Here you can find a tutorial how to use this plugin ! But first you will need [Getting started](https://github.com/RageOfFire/ROF_PlayerVault/wiki/Getting-started)<br>
-Still getting hard way to getting plugin work ? You can join my [discord](https://discord.com/invite/FSUsV3jZ6G) server for support
+# 🗃️ ROF_PlayerVault Wiki
+
+Welcome to the official wiki for **ROF_PlayerVault** — a Minecraft plugin that gives players personal virtual storage vaults.
+
+---
+
+## 📚 Pages
+
+| Page | Description |
+|---|---|
+| [Getting Started](Getting-Started) | Requirements, installation, and first-time setup |
+| [Commands & Permissions](Commands-and-Permissions) | Full command and permission reference |
+| [Default Configuration](Default-Configuration) | Annotated full `config.yml` |
+| [Placeholders](Placeholders) | PlaceholderAPI placeholder list |
+| [FAQ](Frequently-Asked-Questions-(FAQ)) | Common questions and answers |
+
+---
+
+## 🔗 Links
+
+- 🐛 [Report a Bug](https://github.com/RageOfFire/ROF_PlayerVault/issues)
+- 💬 [Discord Support](https://discord.com/invite/FSUsV3jZ6G)
+- 📦 [SpigotMC Page](https://www.spigotmc.org/resources/rof_playervault.114665/)
+- 💼 [Hire Me on Fiverr](https://www.fiverr.com/s/d00632G)
